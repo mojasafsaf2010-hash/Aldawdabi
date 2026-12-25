@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الداودابي للأنشطة المتعددة | تجارة وزراعة وتعدين وثروة حيوانية</title>
+  <meta name="description" content="الداودابي للأنشطة المتعددة شركة سودانية تعمل في التجارة العامة والإنتاج الزراعي والحيواني والتعدين والأحجار الكريمة وخدمات التوريد.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#062e23">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="الداودابي للأنشطة المتعددة">
+  <meta property="og:description" content="نبني المستقبل بثقة وخبرة. تجارة، إنتاج زراعي وحيواني، تعدين وأحجار كريمة.">
+  <meta property="og:locale" content="ar_SD">
+  <link rel="canonical" href="https://YOUR-DOMAIN-HERE/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E🌿%3C/text%3E%3C/svg%3E">
+  <style>
+    :root{--green:#062e23;--green2:#0b4a36;--gold:#e8bd45;--paper:#f7f5ee;--ink:#18352d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Tahoma,Arial,sans-serif;margin:0;background:var(--paper);color:var(--ink);line-height:1.8}
+    a{color:inherit;text-decoration:none}.top{background:var(--green);color:#fff;text-align:center;padding:20px 14px}.logo{font-size:48px;line-height:1.2}h1{color:var(--gold);font-size:clamp(25px,5vw,38px);margin:4px 0}.tagline{color:#f6e8b9}
+    nav{background:#09271f;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:10px}.nav a{color:white;font-size:14px}
+    .hero{background:linear-gradient(125deg,var(--green2),var(--green));color:white;text-align:center;padding:54px 18px}.hero h2{font-size:clamp(28px,5vw,42px);line-height:1.5;margin:0}.gold{color:var(--gold)}.hero p{max-width:720px;margin:14px auto 22px}
+    .btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:bold;border:0;border-radius:9px;padding:11px 20px;cursor:pointer}
+    section{padding:36px 16px;max-width:1100px;margin:auto}section h2{text-align:center;color:var(--green);margin:0 0 22px;font-size:27px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}.card{background:#fff;border-radius:15px;padding:20px 16px;text-align:center;box-shadow:0 3px 12px #173b2a12;border:1px solid #eee}.icon{font-size:40px}.card h3{color:var(--green);margin:5px 0}.price{font-weight:bold;color:#8a6814}.card button{width:100%;margin-top:10px}
+    .about{max-width:850px;text-align:center;margin:auto}.about p{font-size:17px}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.feature{background:#fff;border-right:4px solid var(--gold);padding:15px;border-radius:10px}
+    .contact{background:#eae6d9;border-radius:16px;text-align:center;padding:24px}.contact p{margin:6px}
+    footer{background:var(--green);color:#fff;text-align:center;padding:24px 12px;margin-top:30px}footer h2{color:var(--gold)}
+    .cartbar{position:sticky;bottom:0;background:#fff;border-top:1px solid #ddd;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:5}
+    .small{font-size:13px;color:#64736d}.muted{color:#64736d}
+    @media(max-width:480px){nav{gap:12px}.hero{padding:38px 15px}.cartbar{font-size:14px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"الداودابي للأنشطة المتعددة",
+    "description":"شركة سودانية تعمل في التجارة والإنتاج الزراعي والحيواني والتعدين والأحجار الكريمة.",
+    "telephone":"+249101536964",
+    "email":"info@aldawdabi.com",
+    "address":{"@type":"PostalAddress","addressLocality":"الخرطوم","addressCountry":"SD"},
+    "url":"https://YOUR-DOMAIN-HERE/"
+  }
+  </script>
+</head>
+<body>
+<header class="top">
+  <div class="logo" aria-hidden="true">🌿</div>
+  <h1>الداودابي</h1>
+  <div>للأنشطة المتعددة</div>
+  <div class="tagline">تجارة | إنتاج زراعي وحيواني | تعدين وأحجار كريمة</div>
+</header>
+<nav aria-label="القائمة الرئيسية">
+  <a href="#home">الرئيسية</a><a href="#fields">مجالات العمل</a><a href="#store">المنتجات</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a>
+</nav>
+<main>
+  <div class="hero" id="home">
+    <h2>نبني <span class="gold">المستقبل</span><br>بثقة وخبرة</h2>
+    <p>شركة سودانية تعمل في التجارة العامة والإنتاج الزراعي والحيواني والتعدين، ونسعى إلى بناء شراكات موثوقة وتقديم منتجات وخدمات بجودة عالية.</p>
+    <a class="btn" href="#store">تصفح المنتجات</a>
+  </div>
+  <section id="fields">
+    <h2>مجالات عملنا</h2>
+    <div class="features">
+      <div class="feature">🛒 <b>التجارة العامة</b><br><span class="small">توريد وتجارة المنتجات المختلفة.</span></div>
+      <div class="feature">🌾 <b>الإنتاج الزراعي</b><br><span class="small">محاصيل ومنتجات زراعية.</span></div>
+      <div class="feature">🐄 <b>الإنتاج الحيواني</b><br><span class="small">ماشية ومنتجات حيوانية.</span></div>
+      <div class="feature">💎 <b>التعدين والأحجار الكريمة</b><br><span class="small">موارد معدنية وأحجار كريمة.</span></div>
+    </div>
+  </section>
+  <section id="store">
+    <h2>منتجاتنا وخدماتنا</h2>
+    <p class="muted" style="text-align:center">اختر المنتج وأضفه إلى طلبك، ثم أرسل الطلب مباشرة عبر واتساب.</p>
+    <div class="grid" id="products">
+      <article class="card"><div class="icon">🫘</div><h3>السمسم</h3><p>منتجات ومحاصيل سمسم.</p><div class="price">السعر عند الطلب</div><button class="btn" onclick="add('السمسم')">أضف إلى الطلب</button></article>
+      <article class="card"><div class="icon">🌾</div><h3>محاصيل زراعية</h3><p>استفسر عن المحاصيل المتاحة.</p><div class="price">السعر عند الطلب</div><button class="btn" onclick="add('محاصيل زراعية')">أضف إلى الطلب</button></article>
+      <article class="card"><div class="icon">🐄</div><h3>منتجات حيوانية</h3><p>توريد ومنتجات الثروة الحيوانية.</p><div class="price">السعر عند الطلب</div><button class="btn" onclick="add('منتجات حيوانية')">أضف إلى الطلب</button></article>
+      <article class="card"><div class="icon">💎</div><h3>معادن وأحجار كريمة</h3><p>الاستفسار عن الأنواع والتوفر.</p><div class="price">السعر عند الطلب</div><button class="btn" onclick="add('معادن وأحجار كريمة')">أضف إلى الطلب</button></article>
+      <article class="card"><div class="icon">📦</div><h3>منتجات تجارية</h3><p>منتجات متنوعة حسب الطلب.</p><div class="price">السعر عند الطلب</div><button class="btn" onclick="add('منتجات تجارية')">أضف إلى الطلب</button></article>
+      <article class="card"><div class="icon">🤝</div><h3>خدمات توريد</h3><p>حلول توريد وتنسيق حسب احتياج العميل.</p><div class="price">حسب الطلب</div><button class="btn" onclick="add('خدمات توريد')">أضف إلى الطلب</button></article>
+    </div>
+  </section>
+  <section id="about">
+    <h2>من نحن</h2>
+    <div class="about"><p>الداودابي للأنشطة المتعددة شركة سودانية تعمل في التجارة العامة والإنتاج الزراعي والحيواني والتعدين والأحجار الكريمة. نلتزم بالثقة والوضوح وجودة التعامل، ونسعى إلى خدمة عملائنا وبناء علاقات تجارية مستدامة في السودان وخارجه.</p></div>
+  </section>
+  <section id="contact">
+    <div class="contact">
+      <h2>تواصل معنا</h2>
+      <p>الهاتف وواتساب: <a href="tel:+249101536964"><b dir="ltr">+249 101 536 964</b></a></p>
+      <p>البريد الإلكتروني: <a href="mailto:info@aldawdabi.com">info@aldawdabi.com</a></p>
+      <p>الخرطوم، السودان</p>
+      <a class="btn" href="https://wa.me/249101536964" target="_blank" rel="noopener">راسلنا عبر واتساب</a>
+    </div>
+  </section>
+</main>
+<div class="cartbar"><span>🛒 طلبك: <b id="count">0</b> منتج</span><button class="btn" onclick="sendOrder()">إرسال الطلب عبر واتساب</button></div>
+<footer><h2>الداودابي للأنشطة المتعددة</h2><div>تجارة | إنتاج زراعي وحيواني | تعدين وأحجار كريمة</div><small>© <span id="year">2026</span> جميع الحقوق محفوظة</small></footer>
+<script>
+const cart=[];
+function add(name){cart.push(name);document.getElementById('count').textContent=cart.length;}
+function sendOrder(){
+ if(!cart.length){alert('يرجى إضافة منتج واحد على الأقل إلى الطلب.');return;}
+ const msg='مرحباً، أرغب في الاستفسار وطلب المنتجات التالية:\n'+cart.map((x,i)=>(i+1)+'. '+x).join('\n')+'\nالرجاء التواصل معي بالتفاصيل والأسعار.';
+ window.open('https://wa.me/249101536964?text='+encodeURIComponent(msg),'_blank','noopener');
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
